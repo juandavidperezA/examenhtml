@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="logo_sinfondo.png" alt="logo">
+        </div>
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html" target="_blank">Hogar</a></li>
+                <li><a href="../pages/plataformas.html" target="_blank">Estimador</a></li>
+                <li><a href="#">Reportes</a></li>
+                <li><a href="../pages/resumen.html" target="_blank">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="datos">
+            <h2>necesitamos que ingreses estos datos para validar quien realizo el reporte</h2>
+            <hr>
+        </section>
+
+        <section class="carta1">
+            <h2>digita los siguientes datos</h2>
+
+          <form>
+            <fieldset>
+                <legend>correo electronico</legend><br>
+                <label for="correo">correo: </label>
+                <input type="email" id="correo" name="correo" required min="@" min=".com">
+            </fieldset>
+
+            <fieldset>
+                <legend>numero de telefono</legend><br>
+                <label for="telefono">telefono: </label>
+                <input type="tel" id="telefono" name="telefono" required >
+            </fieldset>
+
+
+            <fieldset>
+                <legend>ingresa tu edad</legend><br>
+                <label for="edad">edad: </label>
+                <input type="tel" id="edad" name="edad" required min="18" max="100">
+            </fieldset>
+            
+            <button class="Enviar">Enviar</button>
+          </form>
+        </section>
+    </main>
+</body>
+</html>
